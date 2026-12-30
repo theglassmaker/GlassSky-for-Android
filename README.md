@@ -2,6 +2,8 @@
 
 ![It said snow. GlassSky asks nine forecasts and keeps count of who's right.](docs/images/banner.jpg)
 
+https://github.com/user-attachments/assets/1092a3d1-6e3f-47d8-a9f2-359a5bd8e38b
+
 I live in Korea, and the forecast here is wrong all the time. It says snow, and
 then it's sunny all day. The next app says something else. And whenever I wanted
 to know more, I was sent to a website. So I made my own.
