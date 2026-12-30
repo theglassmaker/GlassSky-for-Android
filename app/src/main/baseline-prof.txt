@@ -1,0 +1,3 @@
+# What Android should compile before anybody uses the app, instead of finding out bit by bit what's used a lot: all of it. There isn't much.
+HSPLcom/glasssky/app/**->**(**)**
+Lcom/glasssky/app/**;

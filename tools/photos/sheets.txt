@@ -1,0 +1,52 @@
+Who's on which sheet of Landforms.zip, left to right and from top to bottom.
+
+By day
+  Five landmark towers on magenta-2.png: fukuoka sapporo shanghai berlin seattle
+  Five Landmark Towers on Magenta-1.png: auckland chicago dallas buenosaires montreal
+  Boston landmarks on magenta backdrop-5.png: boston daegu
+  Twin landmarks_ Hanbit Tower and Monas-4.png: daejeon jakarta
+  Stratosphere Tower and Koutoubia Minaret-3.png: lasvegas marrakesh
+  Sagrada Família and Cologne Cathedral-1.png: barcelona cologne
+  Petronas Towers beside Leaning Tower of Pisa-4.png: kualalumpur pisa
+  Hallgrímskirkja and Saigon Basilica-1.png: reykjavik saigon
+  Venice Campanile and Warsaw Palace-2.png: venice warsaw
+  Bank of America Plaza and Wat Arun-3.png: atlanta bangkok
+  Cheomseongdae with a Black Window-6.png: gyeongju jeju
+  Yasaka Pagoda and Bank of China Tower-2.png: kyoto hongkong
+  Frauenkirche and Grossmünster side by side-4.png: munich zurich
+  India Gate isolated on magenta-5.png: delhi
+  Osaka Castle Main Keep Cutout-4.png: osaka
+  Temple of Heaven on Marble Terraces-3.png: beijing
+  Twin Balinese Shrines on Magenta-6.png: bali bali
+  Turtle Tower on a Grassy Islet-2.png: hanoi
+  Belém Tower, broadside on magenta-5.png: lisbon
+  Paldalmun Gate with Curved Barbican-1.png: suwon
+  Six landmark cutouts on a magenta grid.png: brussels moscow neworleans stlouis stockholm vienna
+  Six iconic landmarks on magenta-1.png: denver florence helsinki milan mumbai philadelphia
+  Four iconic landmarks on magenta.png: agra istanbul mexicocity washington
+  Four historic landmarks on magenta-1.png: athens budapest prague rome
+  Four iconic landmarks on magenta-1.png: losangeles madrid melbourne singapore
+  Four iconic facades on magenta.png: amsterdam copenhagen miami saopaulo
+  Weathered Sphinx Before the Giza Pyramids-1.png: cairo edinburgh havana trees
+  Golden Gate and Lions Gate suspension bridges.png: sanfrancisco vancouver
+  Gwangan and Incheon Bridge Pair.png: busan incheon
+  Sydney Harbour and Ha’penny Bridges on Magenta.png: sydney dublin
+  Six iconic natural cutouts on magenta.png: rio capetown naples honolulu gwangju nairobi
+  Jet d’Eau’s White Water Veil-3.png: geneva (on black: how bright it is says how much water there is)
+At night
+  Nightlit Landmark Grid on Magenta-3.png: fukuoka sapporo shanghai berlin seattle auckland chicago dallas buenosaires montreal
+  Night-lit landmark cutout sheet-6.png: boston daegu daejeon jakarta lasvegas marrakesh barcelona cologne
+  Precision night illumination of eight landmarks-5.png: kualalumpur pisa reykjavik saigon venice warsaw atlanta bangkok
+  Eight iconic landmarks in night illumination-7.png: geneva gyeongju jeju kyoto munich zurich delhi hongkong
+  Six Iconic Landmarks, Perfectly Lit at Night-7.png: osaka beijing bali bali hanoi lisbon suwon
+  Six Landmarks Under Night Lighting.png: brussels moscow neworleans stlouis stockholm vienna
+  Six landmarks glowing against magenta-2.png: denver florence helsinki milan mumbai philadelphia
+  Four World Landmarks at Night.png: agra istanbul mexicocity washington
+  Four iconic landmarks in night lighting-2.png: athens budapest prague rome
+  Four landmarks lit against magenta-2.png: losangeles madrid melbourne singapore
+  Nightlit landmarks on a magenta backdrop.png: amsterdam copenhagen miami saopaulo
+  Night-lit landmarks on vivid magenta-2.png: cairo edinburgh havana trees
+  Golden Gate and Lions Gate at Night.png: sanfrancisco vancouver
+  Nighttime Gwangan and Incheon Bridges.png: busan incheon
+  Twin Bridges in Midnight Magenta.png: sydney dublin
+  Moonlit Mountains, Acacia, and Giraffe.png: rio capetown naples honolulu gwangju nairobi

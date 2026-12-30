@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 and earlier. Settings and places are backed up; the weather itself is old by the time it's back. -->
+<full-backup-content>
+    <exclude domain="file" path="weather/" />
+</full-backup-content>

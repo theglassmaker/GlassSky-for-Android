@@ -1,0 +1,24 @@
+# Android Studio and Gradle: made on your machine, never uploaded
+*.iml
+.gradle/
+.idea/
+.kotlin/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Built apps and signing keys: the APK goes in Releases, the key stays private
+*.apk
+*.aab
+*.jks
+*.keystore
+release/
+
+# macOS
+.DS_Store
+
+# Only for whoever builds it here, not in the public repo
+docs/HANDOFF.md
+app/src/test/

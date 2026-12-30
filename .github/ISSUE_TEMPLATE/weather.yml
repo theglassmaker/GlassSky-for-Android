@@ -1,0 +1,44 @@
+name: The weather was wrong
+description: GlassSky said one thing, and outside it was another
+title: "Weather: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you, this is how it gets better. One wrong day says little, so if it keeps happening, say so.
+  - type: input
+    id: place
+    attributes:
+      label: Where?
+      description: The town or the district is enough. Leave out your address.
+      placeholder: Gangnam, Seoul
+    validations:
+      required: true
+  - type: input
+    id: time
+    attributes:
+      label: When?
+      placeholder: December 30, around 8 AM
+    validations:
+      required: true
+  - type: textarea
+    id: said
+    attributes:
+      label: What did it say, and what was it like outside?
+      description: A screenshot helps, best of all the page that opens when you tap on "9 forecasts agree".
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often does that happen where you are?
+      options:
+        - This is the first time
+        - Now and then
+        - All the time
+  - type: input
+    id: version
+    attributes:
+      label: Which GlassSky?
+      description: It's at the end of the settings, under Updates.
+      placeholder: "1.0"

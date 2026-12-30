@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">GlassSky</string>
+    <string name="widget_window">Window</string>
+    <string name="widget_window_about">What it’s like outside, and the hours to come. Touch one and the window goes there.</string>
+    <string name="widget_small">Small window</string>
+    <string name="widget_small_about">How warm it is, and what’s next.</string>
+    <string name="widget_strip">Hours</string>
+    <string name="widget_strip_about">Only the glass bar with the next hours.</string>
+    <string name="widget_cookie">Cookie</string>
+    <string name="widget_cookie_about">The weather in the shape the app loves.</string>
+    <string name="widget_days">Days</string>
+    <string name="widget_days_about">The next days side by side. Make it taller for up to ten of them.</string>
+    <string name="widget_tiny">Small cookie</string>
+    <string name="widget_tiny_about">How warm it is, in one square. Small enough for lock screens that take widgets.</string>
+    <string name="widget_pill">Line</string>
+    <string name="widget_pill_about">How warm it is, and what it’s like. Small enough for lock screens that take widgets.</string>
+    <string name="wall">GlassSky window</string>
+    <string name="wall_about">The weather outside, behind your clock.</string>
+    <string name="widget_place">Which place?</string>
+</resources>
